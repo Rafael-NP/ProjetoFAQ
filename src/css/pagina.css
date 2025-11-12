@@ -11,32 +11,33 @@ body{
 
 h1{
     margin-top: 100px;
-    font-size: 4rem;
-    color: orangered;
+    font-size: 2rem;
+    color: green;
     margin-bottom: 100px;
-    animation: efeito1 15s infinite;
-}
-
-h1:hover{
-    text-decoration: underline;
-    font-size: 3rem;
-    border-bottom: 10px solid #000;
+    animation: efeito1 3s infinite;
+    text-align: center;
 }
 
 img{
+    display: block;
+    margin: auto;
     border-radius: 10%;
     width: 250px;
-    animation: efeito3 15s infinite;
+    animation: efeito3 3s infinite;
 }
 
 @keyframes efeito1{
-    from {
-        margin-left: 100%;
-        width: 100%;
+    0%{
+        font-size: 2.3rem;
+        text-shadow: 0 0 10px green;
     }
-    to {
-        margin-left: -100%;
-        width: -100%;
+    50%{
+        font-size: 2rem;
+        text-shadow: none;
+    }
+    100%{
+        font-size: 2.3rem;
+        text-shadow: 0 0 10px green;
     }
 }
 
@@ -53,10 +54,27 @@ img{
 }
 
 @keyframes efeito3{
-    from {
-        margin-left: 120%;
+    0%{
+        transform: scaleX(1.2);
     }
-    to {
-        margin-left: -100%;
+    50%{
+        transform: scaleY(1.2);
     }
+    100%{
+        transform: scaleX(1.2);
+    }
+}
+
+footer{
+    margin: 100px;
+}
+
+footer a{
+    color: #000;
+    text-decoration: none;
+}
+
+footer a:hover{
+    color: #a70202;
+    text-decoration: 1px solid underline;
 }
